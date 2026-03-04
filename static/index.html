@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Adino AI Assistant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-bg">
+    <div class="glow glow-1"></div>
+    <div class="glow glow-2"></div>
+
+    <div class="chat-shell">
+      <header class="chat-header">
+        <div class="brand">
+          <div class="logo-circle">A</div>
+          <div>
+            <h1>Adino Support</h1>
+            <p>Your role‑aware knowledge assistant</p>
+          </div>
+        </div>
+        <div class="role-select">
+          <label for="role">You are</label>
+          <select id="role">
+            <option>Managers</option>
+            <option>HR staff</option>
+            <option>Systems Administrator</option>
+            <option>IT staff</option>
+            <option>Receptionist</option>
+          </select>
+
+        </div>
+      </header>
+
+      <main id="chat" class="chat-window">
+        <!-- Messages get injected here -->
+      </main>
+
+      <footer class="chat-input-bar">
+        <input
+          id="input"
+          type="text"
+          placeholder="Ask anything about company policies, leaves, salary, etc..."
+        />
+        <button onclick="send()">
+          <span>Send</span>
+          <span class="send-icon">➤</span>
+        </button>
+      </footer>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
